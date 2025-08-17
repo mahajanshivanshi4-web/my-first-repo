@@ -17,8 +17,6 @@ int main(){
     int n;
     cout<<"TYPE A NUMBER:"<<endl;
     cin>>n;
-    
-    
-    
+ 
     fibo(n);
 }
